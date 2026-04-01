@@ -47,7 +47,7 @@
 
 ## Automation & No-Code
 
-- [n8n Community Node](https://github.com/dbhurley/n8n-nodes-plasmate) - Use Plasmate in n8n workflows without writing code. Four operations: Fetch Page, Extract Text, Extract Links, Extract Structured Data. Install via `n8n-nodes-plasmate`.
+- [n8n Community Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Use Plasmate in n8n workflows without writing code. Four operations: Fetch Page, Extract Text, Extract Links, Extract Structured Data. Install via `n8n-nodes-plasmate`.
 
 ## Web Scraping
 
@@ -70,7 +70,7 @@
 - [Python Quickstart](https://github.com/plasmate-labs/quickstart-python) - Use this template to get started with Python.
 - [Node.js Quickstart](https://github.com/plasmate-labs/quickstart-node) - Use this template for Node.js.
 - [Rust Quickstart](https://github.com/plasmate-labs/quickstart-rust) - Use this template for Rust.
-- [Shell Quickstart](https://github.com/dbhurley/quickstart-shell) - Three shell scripts using `plasmate fetch` + `jq`. No language runtime required — works anywhere bash and jq are available.
+- [Shell Quickstart](https://github.com/plasmate-labs/quickstart-shell) - Three shell scripts using `plasmate fetch` + `jq`. No language runtime required — works anywhere bash and jq are available.
 - [Replit Template](https://github.com/plasmate-labs/replit-template) - Try Plasmate in your browser. [![Run on Replit](https://replit.com/badge/github/plasmate-labs/replit-template)](https://replit.com/github/plasmate-labs/replit-template)
 
 ## Standards & Proposals
