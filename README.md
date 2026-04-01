@@ -7,6 +7,7 @@
 - [Official](#official)
 - [Installation](#installation)
 - [AI Framework Integrations](#ai-framework-integrations)
+- [Automation & No-Code](#automation--no-code)
 - [Web Scraping](#web-scraping)
 - [Auditing Tools](#auditing-tools)
 - [Developer Tools](#developer-tools)
@@ -44,6 +45,10 @@
 - [MCP Server](https://github.com/plasmate-labs/plasmate-mcp) - Use with Claude Code, Claude Desktop, Cursor, Windsurf. ([npm](https://www.npmjs.com/package/plasmate-mcp))
 - [OpenClaw Skill](https://github.com/plasmate-labs/skill-openclaw) - Browse the web via Plasmate in OpenClaw.
 
+## Automation & No-Code
+
+- [n8n Community Node](https://github.com/dbhurley/n8n-nodes-plasmate) - Use Plasmate in n8n workflows without writing code. Four operations: Fetch Page, Extract Text, Extract Links, Extract Structured Data. Install via `n8n-nodes-plasmate`.
+
 ## Web Scraping
 
 - [Scrapy Middleware](https://github.com/plasmate-labs/scrapy-plasmate) - Drop-in Scrapy downloader middleware using Plasmate.
@@ -65,6 +70,7 @@
 - [Python Quickstart](https://github.com/plasmate-labs/quickstart-python) - Use this template to get started with Python.
 - [Node.js Quickstart](https://github.com/plasmate-labs/quickstart-node) - Use this template for Node.js.
 - [Rust Quickstart](https://github.com/plasmate-labs/quickstart-rust) - Use this template for Rust.
+- [Shell Quickstart](https://github.com/dbhurley/quickstart-shell) - Three shell scripts using `plasmate fetch` + `jq`. No language runtime required — works anywhere bash and jq are available.
 - [Replit Template](https://github.com/plasmate-labs/replit-template) - Try Plasmate in your browser. [![Run on Replit](https://replit.com/badge/github/plasmate-labs/replit-template)](https://replit.com/github/plasmate-labs/replit-template)
 
 ## Standards & Proposals
@@ -77,11 +83,14 @@
 
 ## Marketing & Brand
 
-*Coming soon.*
+*Official brand guidelines and press kit coming soon. In the meantime, the Plasmate mark and wordmark are used throughout the official repos — see [plasmate-labs/skill-openclaw](https://github.com/plasmate-labs/skill-openclaw) for an approved usage example. Community-contributed social assets (OG cards, square tiles) available on request via [Discord](https://discord.gg/plasmate).*
 
 ## Articles & Talks
 
-*Coming soon. PRs welcome!*
+- [Real-World Token Savings: 51-URL Benchmark Analysis](https://github.com/plasmate-labs/plasmate-benchmarks/blob/main/results/2026-04-01-summary.md) - First full run of the benchmark suite across 51 real-world URLs. Highlights: Google Cloud 117.9x, NYT 110.3x, Linear 81.5x, Stripe docs 54.3x. 6.7M tokens saved in a single pass. Includes category breakdowns, failure analysis, and honest accounting of where SOM loses to raw HTML.
+- [Failure Mode Analysis: Why Plasmate Gets 403 on Some Sites](https://github.com/plasmate-labs/plasmate/issues/25) - Investigation into TLS fingerprinting as the root cause of 403s that persist despite browser-realistic HTTP headers. Covers the difference between header-based blocking (fixable with `--user-agent`) and TLS fingerprint detection (requires deeper changes).
+
+*PRs welcome — blog posts, tutorials, conference talks, demo videos.*
 
 ## Community
 
