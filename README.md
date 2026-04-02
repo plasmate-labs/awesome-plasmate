@@ -22,6 +22,7 @@
 - [Plasmate Engine](https://github.com/plasmate-labs/plasmate) - The core browser engine. Rust, Apache 2.0.
 - [Documentation](https://docs.plasmate.app) - Official docs site.
 - [Website](https://plasmate.app) - Landing page with benchmarks and comparison.
+- [MCP Registry](https://registry.modelcontextprotocol.io/servers/io.github.plasmate-labs%2Fplasmate) - Listed on the official MCP Registry. First browser/web tool in the registry.
 - [SOM Cache](https://github.com/plasmate-labs/som-cache) - Semantic CDN for AI agents.
 - [Plasmate Cloud](https://github.com/plasmate-labs/plasmate-cloud) - Fleet orchestration (coming soon).
 - [Chrome Extension](https://github.com/plasmate-labs/plasmate-extension) - Export auth cookies to Plasmate.
@@ -36,9 +37,9 @@
 
 ## AI Framework Integrations
 
-- [LangChain](https://github.com/langchain-ai/langchain/pull/36208) - PlasmateSOMLoader, PlasmateWebBrowseTool, PlasmateBatchLoader. (PR pending)
-- [LlamaIndex](https://github.com/run-llama/llama_index/pull/21144) - PlasmateWebReader for RAG pipelines. (PR pending)
-- [Browser Use](https://github.com/browser-use/browser-use/pull/4516) - Integration guide and decision matrix. (PR pending)
+- [LangChain](https://github.com/plasmate-labs/langchain-plasmate) - PlasmateSOMLoader, PlasmateWebBrowseTool, PlasmateBatchLoader.
+- [LlamaIndex](https://github.com/plasmate-labs/llamaindex-plasmate) - PlasmateWebReader for RAG pipelines.
+- [Browser Use](https://github.com/plasmate-labs/plasmate/tree/master/integrations/browser-use) - Drop-in SOM extractor replacing Browser Use's default DOM serialisation.
 - [CrewAI](https://github.com/plasmate-labs/crewai-plasmate) - PlasmateFetchTool for CrewAI agents.
 - [AutoGen](https://github.com/plasmate-labs/autogen-plasmate) - plasmate_fetch function for AutoGen.
 - [Smolagents](https://github.com/plasmate-labs/smolagents-plasmate) - PlasmateFetchTool for HuggingFace Smolagents.
@@ -63,6 +64,8 @@
 
 - [Benchmarks](https://github.com/plasmate-labs/plasmate-benchmarks) - Reproducible benchmark suite. Run them yourself.
 - [GitHub Action](https://github.com/plasmate-labs/som-action) - Fetch pages with Plasmate in CI/CD workflows.
+- [Plasmate WASM](https://github.com/plasmate-labs/plasmate-wasm) - SOM compiler as WebAssembly. Run in any JS runtime — browser, Deno, Bun — without a binary install.
+- [Pi Extension](https://github.com/plasmate-labs/pi-plasmate) - Web browsing via Plasmate SOM for the Pi coding agent.
 - [Jupyter Notebooks](https://github.com/plasmate-labs/notebooks) - Interactive notebooks for learning Plasmate. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/plasmate-labs/notebooks/blob/main/01-getting-started.ipynb)
 
 ## Quickstart Templates
@@ -114,7 +117,7 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 | **Extension** | [plasmate-extension](https://github.com/plasmate-labs/plasmate-extension) - Chrome cookie export |
 | **SDKs** | [Python](https://github.com/plasmate-labs/plasmate-python) / [Node.js](https://github.com/plasmate-labs/quickstart-node) / [Go](https://docs.plasmate.app/sdk-go) / [Rust](https://github.com/plasmate-labs/quickstart-rust) |
 | **Frameworks** | [LangChain](https://github.com/langchain-ai/langchain/pull/36208) / [CrewAI](https://github.com/plasmate-labs/crewai-plasmate) / [AutoGen](https://github.com/plasmate-labs/autogen-plasmate) / [Smolagents](https://github.com/plasmate-labs/smolagents-plasmate) |
-| **Tools** | [Scrapy](https://github.com/plasmate-labs/scrapy-plasmate) / [Audit](https://github.com/plasmate-labs/plasmate-audit) / [A11y](https://github.com/plasmate-labs/plasmate-a11y) / [GitHub Action](https://github.com/plasmate-labs/som-action) |
-| **Resources** | [Awesome Plasmate](https://github.com/plasmate-labs/awesome-plasmate) / [Notebooks](https://github.com/plasmate-labs/notebooks) / [Benchmarks](https://github.com/plasmate-labs/plasmate-benchmarks) |
+| **Tools** | [Scrapy](https://github.com/plasmate-labs/scrapy-plasmate) / [Audit](https://github.com/plasmate-labs/plasmate-audit) / [A11y](https://github.com/plasmate-labs/plasmate-a11y) / [GitHub Action](https://github.com/plasmate-labs/som-action) / [WASM](https://github.com/plasmate-labs/plasmate-wasm) |
+| **Resources** | [Awesome Plasmate](https://github.com/plasmate-labs/awesome-plasmate) / [Notebooks](https://github.com/plasmate-labs/notebooks) / [Benchmarks](https://github.com/plasmate-labs/plasmate-benchmarks) / [Pi](https://github.com/plasmate-labs/pi-plasmate) |
 | **Docs** | [docs.plasmate.app](https://docs.plasmate.app) |
 | **W3C** | [Web Content Browser for AI Agents](https://www.w3.org/community/web-content-browser-ai/) |
