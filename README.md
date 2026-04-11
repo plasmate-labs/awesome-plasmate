@@ -85,6 +85,7 @@
 ## Example Apps
 
 - [Plasmate Chat](https://github.com/plasmate-labs/plasmate-chat) - Chat with any website. RAG demo using Plasmate + LlamaIndex + Streamlit.
+- [Price Tracker](https://github.com/plasmate-labs/plasmate-price-tracker) - Monitor product prices, get Slack/Discord/Email alerts on drops.
 
 ## Quickstart Templates
 
