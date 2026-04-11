@@ -44,6 +44,9 @@
 - [CrewAI](https://github.com/plasmate-labs/crewai-plasmate) - PlasmateFetchTool for CrewAI agents.
 - [AutoGen](https://github.com/plasmate-labs/autogen-plasmate) - plasmate_fetch function for AutoGen.
 - [Smolagents](https://github.com/plasmate-labs/smolagents-plasmate) - PlasmateFetchTool for HuggingFace Smolagents.
+- [Haystack](https://github.com/plasmate-labs/haystack-plasmate) - PlasmateWebFetcher component for deepset's RAG framework.
+- [DSPy](https://github.com/plasmate-labs/dspy-plasmate) - PlasmateRetriever and tools for Stanford's LLM programming framework.
+- [Dify](https://github.com/plasmate-labs/dify-plasmate) - Tool plugin for the open-source LLM application platform.
 - [MCP Server](https://github.com/plasmate-labs/plasmate-mcp) - Use with Claude Code, Claude Desktop, Cursor, Windsurf. ([npm](https://www.npmjs.com/package/plasmate-mcp))
 - [OpenAI GPT Action](https://github.com/plasmate-labs/openai-gpt-plasmate) - Give ChatGPT custom GPTs structured web browsing.
 - [OpenClaw Skill](https://github.com/plasmate-labs/skill-openclaw) - Browse the web via Plasmate in OpenClaw.
@@ -51,6 +54,7 @@
 ## Automation & No-Code
 
 - [n8n Community Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Use Plasmate in n8n workflows without writing code. Four operations: Fetch Page, Extract Text, Extract Links, Extract Structured Data. Install via `n8n-nodes-plasmate`.
+- [Activepieces](https://github.com/plasmate-labs/activepieces-plasmate) - Piece for the open-source Zapier alternative. Three actions with selector filtering.
 
 ## Web Scraping
 
