@@ -10,6 +10,7 @@
 - [Automation & No-Code](#automation--no-code)
 - [Web Scraping](#web-scraping)
 - [Auditing Tools](#auditing-tools)
+- [Automation & Workflows](#automation--workflows)
 - [Developer Tools](#developer-tools)
 - [Quickstart Templates](#quickstart-templates)
 - [Standards & Proposals](#standards--proposals)
@@ -44,6 +45,7 @@
 - [AutoGen](https://github.com/plasmate-labs/autogen-plasmate) - plasmate_fetch function for AutoGen.
 - [Smolagents](https://github.com/plasmate-labs/smolagents-plasmate) - PlasmateFetchTool for HuggingFace Smolagents.
 - [MCP Server](https://github.com/plasmate-labs/plasmate-mcp) - Use with Claude Code, Claude Desktop, Cursor, Windsurf. ([npm](https://www.npmjs.com/package/plasmate-mcp))
+- [OpenAI GPT Action](https://github.com/plasmate-labs/openai-gpt-plasmate) - Give ChatGPT custom GPTs structured web browsing.
 - [OpenClaw Skill](https://github.com/plasmate-labs/skill-openclaw) - Browse the web via Plasmate in OpenClaw.
 
 ## Automation & No-Code
@@ -60,8 +62,15 @@
 - [Site Auditor](https://github.com/plasmate-labs/plasmate-audit) - SEO and content quality auditing. 10x faster than Chrome-based tools.
 - [Accessibility Auditor](https://github.com/plasmate-labs/plasmate-a11y) - A11y checks powered by SOM analysis.
 
+## Automation & Workflows
+
+- [n8n Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Community node for n8n workflow automation.
+- [MarkItDown Plugin](https://github.com/plasmate-labs/markitdown-plasmate) - Convert live URLs via Plasmate instead of BeautifulSoup.
+
 ## Developer Tools
 
+- [Raycast Extension](https://github.com/plasmate-labs/raycast-plasmate) - Fetch web pages as SOM directly from your launcher.
+- [Cloudflare Workers](https://github.com/plasmate-labs/cloudflare-worker-plasmate) - Deploy SOM compilation to the edge.
 - [Benchmarks](https://github.com/plasmate-labs/plasmate-benchmarks) - Reproducible benchmark suite. Run them yourself.
 - [GitHub Action](https://github.com/plasmate-labs/som-action) - Fetch pages with Plasmate in CI/CD workflows.
 - [Plasmate WASM](https://github.com/plasmate-labs/plasmate-wasm) - SOM compiler as WebAssembly. Run in any JS runtime — browser, Deno, Bun — without a binary install.
