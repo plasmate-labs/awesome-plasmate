@@ -12,6 +12,7 @@
 - [Auditing Tools](#auditing-tools)
 - [Automation & Workflows](#automation--workflows)
 - [Developer Tools](#developer-tools)
+- [Example Apps](#example-apps)
 - [Quickstart Templates](#quickstart-templates)
 - [Standards & Proposals](#standards--proposals)
 - [Marketing & Brand](#marketing--brand)
@@ -80,6 +81,10 @@
 - [Plasmate WASM](https://github.com/plasmate-labs/plasmate-wasm) - SOM compiler as WebAssembly. Run in any JS runtime — browser, Deno, Bun — without a binary install.
 - [Pi Extension](https://github.com/plasmate-labs/pi-plasmate) - Web browsing via Plasmate SOM for the Pi coding agent.
 - [Jupyter Notebooks](https://github.com/plasmate-labs/notebooks) - Interactive notebooks for learning Plasmate. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/plasmate-labs/notebooks/blob/main/01-getting-started.ipynb)
+
+## Example Apps
+
+- [Plasmate Chat](https://github.com/plasmate-labs/plasmate-chat) - Chat with any website. RAG demo using Plasmate + LlamaIndex + Streamlit.
 
 ## Quickstart Templates
 
