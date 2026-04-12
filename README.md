@@ -62,6 +62,7 @@
 - [Langflow](https://github.com/plasmate-labs/langflow-plasmate) - Custom components for the visual AI builder (146K stars).
 - [Stagehand](https://github.com/plasmate-labs/stagehand-plasmate) - Integration with Stagehand's act/extract/observe primitives.
 - [Graphiti](https://github.com/plasmate-labs/graphiti-plasmate) - Build real-time knowledge graphs from web content.
+- [Semantic Kernel](https://github.com/plasmate-labs/semantic-kernel-plasmate) - Microsoft's AI orchestration framework plugin.
 
 ## Automation & No-Code
 
