@@ -71,6 +71,7 @@
 - [n8n Community Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Use Plasmate in n8n workflows without writing code. Four operations: Fetch Page, Extract Text, Extract Links, Extract Structured Data. Install via `n8n-nodes-plasmate`.
 - [Activepieces](https://github.com/plasmate-labs/activepieces-plasmate) - Piece for the open-source Zapier alternative. Three actions with selector filtering.
 - [Flowise](https://github.com/plasmate-labs/flowise-plasmate) - Custom nodes for the visual LLM flow builder (51K stars).
+- [Make.com](https://github.com/plasmate-labs/make-plasmate) - Custom app for visual workflow automation (Zapier alternative).
 
 ## Web Scraping
 
