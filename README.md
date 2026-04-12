@@ -5,6 +5,7 @@
 ## Contents
 
 - [Official](#official)
+- [Commercial](#commercial)
 - [Installation](#installation)
 - [AI Framework Integrations](#ai-framework-integrations)
 - [Automation & No-Code](#automation--no-code)
@@ -28,6 +29,13 @@
 - [SOM Cache](https://github.com/plasmate-labs/som-cache) - Semantic CDN for AI agents.
 - [Plasmate Cloud](https://github.com/plasmate-labs/plasmate-cloud) - Fleet orchestration (coming soon).
 - [Chrome Extension](https://github.com/plasmate-labs/plasmate-extension) - Export auth cookies to Plasmate.
+- [Blog](https://blog.plasmate.app) - Technical blog with benchmarks, tutorials, and case studies.
+
+## Commercial
+
+- [Plasmate Labs](https://plasmatelabs.com) - Company site. Research-driven AI infrastructure.
+- [Plasmate Cloud](https://cloud.plasmate.app) - Managed SOM compilation, fleet orchestration, proxy network.
+- [SOM Cache](https://somcache.com) - Semantic CDN for AI agents. Pre-compiled structured web content.
 
 ## Installation
 
