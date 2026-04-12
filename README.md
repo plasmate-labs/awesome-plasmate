@@ -102,6 +102,7 @@
 ## Developer Tools
 
 - [VS Code Extension](https://github.com/plasmate-labs/vscode-plasmate) - Fetch and view web pages as SOM directly in your editor.
+- [Cursor Extension](https://github.com/plasmate-labs/cursor-plasmate) - Fetch web pages as SOM in the AI-first IDE.
 - [Raycast Extension](https://github.com/plasmate-labs/raycast-plasmate) - Fetch web pages as SOM directly from your launcher.
 - [Cloudflare Workers](https://github.com/plasmate-labs/cloudflare-worker-plasmate) - Deploy SOM compilation to the edge.
 - [Benchmarks](https://github.com/plasmate-labs/plasmate-benchmarks) - Reproducible benchmark suite. Run them yourself.
