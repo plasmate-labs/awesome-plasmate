@@ -51,16 +51,20 @@
 - [MCP Server](https://github.com/plasmate-labs/plasmate-mcp) - Use with Claude Code, Claude Desktop, Cursor, Windsurf. ([npm](https://www.npmjs.com/package/plasmate-mcp))
 - [OpenAI GPT Action](https://github.com/plasmate-labs/openai-gpt-plasmate) - Give ChatGPT custom GPTs structured web browsing.
 - [OpenClaw Skill](https://github.com/plasmate-labs/skill-openclaw) - Browse the web via Plasmate in OpenClaw.
+- [Langflow](https://github.com/plasmate-labs/langflow-plasmate) - Custom components for the visual AI builder (146K stars).
+- [Stagehand](https://github.com/plasmate-labs/stagehand-plasmate) - Integration with Stagehand's act/extract/observe primitives.
 
 ## Automation & No-Code
 
 - [n8n Community Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Use Plasmate in n8n workflows without writing code. Four operations: Fetch Page, Extract Text, Extract Links, Extract Structured Data. Install via `n8n-nodes-plasmate`.
 - [Activepieces](https://github.com/plasmate-labs/activepieces-plasmate) - Piece for the open-source Zapier alternative. Three actions with selector filtering.
+- [Flowise](https://github.com/plasmate-labs/flowise-plasmate) - Custom nodes for the visual LLM flow builder (51K stars).
 
 ## Web Scraping
 
 - [Scrapy Middleware](https://github.com/plasmate-labs/scrapy-plasmate) - Drop-in Scrapy downloader middleware using Plasmate.
 - [Python Scraper](https://github.com/plasmate-labs/plasmate-python) - Standalone Python scraping toolkit with batch support.
+- [ScrapeGraphAI](https://github.com/plasmate-labs/scrapegraphai-plasmate) - Plasmate fetcher for graph-based AI scraping pipelines.
 
 ## Auditing Tools
 
@@ -136,7 +140,7 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 | **MCP** | [plasmate-mcp](https://github.com/plasmate-labs/plasmate-mcp) - Claude Code, Cursor, Windsurf |
 | **Extension** | [plasmate-extension](https://github.com/plasmate-labs/plasmate-extension) - Chrome cookie export |
 | **SDKs** | [Python](https://github.com/plasmate-labs/plasmate-python) / [Node.js](https://github.com/plasmate-labs/quickstart-node) / [Go](https://docs.plasmate.app/sdk-go) / [Rust](https://github.com/plasmate-labs/quickstart-rust) |
-| **Frameworks** | [LangChain](https://github.com/langchain-ai/langchain/pull/36208) / [CrewAI](https://github.com/plasmate-labs/crewai-plasmate) / [AutoGen](https://github.com/plasmate-labs/autogen-plasmate) / [Smolagents](https://github.com/plasmate-labs/smolagents-plasmate) |
+| **Frameworks** | [LangChain](https://github.com/langchain-ai/langchain/pull/36208) / [CrewAI](https://github.com/plasmate-labs/crewai-plasmate) / [AutoGen](https://github.com/plasmate-labs/autogen-plasmate) / [Smolagents](https://github.com/plasmate-labs/smolagents-plasmate) / [Langflow](https://github.com/plasmate-labs/langflow-plasmate) / [Flowise](https://github.com/plasmate-labs/flowise-plasmate) |
 | **Tools** | [Scrapy](https://github.com/plasmate-labs/scrapy-plasmate) / [Audit](https://github.com/plasmate-labs/plasmate-audit) / [A11y](https://github.com/plasmate-labs/plasmate-a11y) / [GitHub Action](https://github.com/plasmate-labs/som-action) / [WASM](https://github.com/plasmate-labs/plasmate-wasm) |
 | **Resources** | [Awesome Plasmate](https://github.com/plasmate-labs/awesome-plasmate) / [Notebooks](https://github.com/plasmate-labs/notebooks) / [Benchmarks](https://github.com/plasmate-labs/plasmate-benchmarks) / [Pi](https://github.com/plasmate-labs/pi-plasmate) |
 | **Docs** | [docs.plasmate.app](https://docs.plasmate.app) |
