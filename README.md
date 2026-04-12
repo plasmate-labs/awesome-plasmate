@@ -79,6 +79,7 @@
 - [Python Scraper](https://github.com/plasmate-labs/plasmate-python) - Standalone Python scraping toolkit with batch support.
 - [ScrapeGraphAI](https://github.com/plasmate-labs/scrapegraphai-plasmate) - Plasmate fetcher for graph-based AI scraping pipelines.
 - [Crawl4AI](https://github.com/plasmate-labs/crawl4ai-plasmate) - Drop-in replacement for Crawl4AI with 10-100x token compression.
+- [Firecrawl](https://github.com/plasmate-labs/firecrawl-plasmate) - Drop-in replacement for Firecrawl with local execution.
 
 ## Auditing Tools
 
@@ -89,6 +90,7 @@
 
 - [n8n Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Community node for n8n workflow automation.
 - [MarkItDown Plugin](https://github.com/plasmate-labs/markitdown-plasmate) - Convert live URLs via Plasmate instead of BeautifulSoup.
+- [Temporal](https://github.com/plasmate-labs/temporal-plasmate) - Enterprise workflow orchestration (used by Stripe, Netflix).
 
 ## Developer Tools
 
