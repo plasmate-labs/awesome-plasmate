@@ -64,6 +64,7 @@
 - [Stagehand](https://github.com/plasmate-labs/stagehand-plasmate) - Integration with Stagehand's act/extract/observe primitives.
 - [Graphiti](https://github.com/plasmate-labs/graphiti-plasmate) - Build real-time knowledge graphs from web content.
 - [Semantic Kernel](https://github.com/plasmate-labs/semantic-kernel-plasmate) - Microsoft's AI orchestration framework plugin.
+- [Vercel AI SDK](https://github.com/plasmate-labs/plasmate/tree/master/integrations/vercel-ai) - Tools for the Vercel AI SDK. ([npm](https://www.npmjs.com/package/@plasmate/ai))
 
 ## Automation & No-Code
 
