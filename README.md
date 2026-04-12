@@ -61,6 +61,7 @@
 - [OpenClaw Skill](https://github.com/plasmate-labs/skill-openclaw) - Browse the web via Plasmate in OpenClaw.
 - [Langflow](https://github.com/plasmate-labs/langflow-plasmate) - Custom components for the visual AI builder (146K stars).
 - [Stagehand](https://github.com/plasmate-labs/stagehand-plasmate) - Integration with Stagehand's act/extract/observe primitives.
+- [Graphiti](https://github.com/plasmate-labs/graphiti-plasmate) - Build real-time knowledge graphs from web content.
 
 ## Automation & No-Code
 
