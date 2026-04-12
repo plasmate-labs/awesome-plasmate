@@ -12,6 +12,7 @@
 - [Web Scraping](#web-scraping)
 - [Auditing Tools](#auditing-tools)
 - [Automation & Workflows](#automation--workflows)
+- [Database & Storage](#database--storage)
 - [Developer Tools](#developer-tools)
 - [Example Apps](#example-apps)
 - [Quickstart Templates](#quickstart-templates)
@@ -91,6 +92,10 @@
 - [n8n Node](https://github.com/plasmate-labs/n8n-nodes-plasmate) - Community node for n8n workflow automation.
 - [MarkItDown Plugin](https://github.com/plasmate-labs/markitdown-plasmate) - Convert live URLs via Plasmate instead of BeautifulSoup.
 - [Temporal](https://github.com/plasmate-labs/temporal-plasmate) - Enterprise workflow orchestration (used by Stripe, Netflix).
+
+## Database & Storage
+
+- [Supabase](https://github.com/plasmate-labs/supabase-plasmate) - Store and search web content with pgvector semantic search.
 
 ## Developer Tools
 
