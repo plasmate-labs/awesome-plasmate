@@ -75,6 +75,8 @@
 - [Activepieces](https://github.com/plasmate-labs/activepieces-plasmate) - Piece for the open-source Zapier alternative. Three actions with selector filtering.
 - [Flowise](https://github.com/plasmate-labs/flowise-plasmate) - Custom nodes for the visual LLM flow builder (51K stars).
 - [Make.com](https://github.com/plasmate-labs/make-plasmate) - Custom app for visual workflow automation (Zapier alternative).
+- [Zapier](https://github.com/plasmate-labs/zapier-plasmate) - Zapier CLI app with 4 actions and page change trigger.
+- [Airtable](https://github.com/plasmate-labs/airtable-plasmate) - Store web content in Airtable with automation scripts.
 
 ## Web Scraping
 
