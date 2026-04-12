@@ -36,6 +36,7 @@
 - [Plasmate Labs](https://plasmatelabs.com) - Company site. Research-driven AI infrastructure.
 - [Plasmate Cloud](https://cloud.plasmate.app) - Managed SOM compilation, fleet orchestration, proxy network.
 - [SOM Cache](https://somcache.com) - Semantic CDN for AI agents. Pre-compiled structured web content.
+- [SOMReady](https://somready.com) - SaaS for publishers. Serve SOM to AI agents, analytics dashboard, attribution tracking.
 
 ## Installation
 
