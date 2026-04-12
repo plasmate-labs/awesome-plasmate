@@ -98,6 +98,7 @@
 
 - [Supabase](https://github.com/plasmate-labs/supabase-plasmate) - Store and search web content with pgvector semantic search.
 - [Prisma](https://github.com/plasmate-labs/prisma-plasmate) - Type-safe ORM integration with full-text search.
+- [PlanetScale](https://github.com/plasmate-labs/planetscale-plasmate) - Serverless MySQL with branching workflow.
 
 ## Developer Tools
 
