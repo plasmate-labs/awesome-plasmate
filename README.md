@@ -67,6 +67,7 @@
 - [Semantic Kernel](https://github.com/plasmate-labs/semantic-kernel-plasmate) - Microsoft's AI orchestration framework plugin.
 - [Vercel AI SDK](https://github.com/plasmate-labs/plasmate/tree/master/integrations/vercel-ai) - Tools for the Vercel AI SDK. ([npm](https://www.npmjs.com/package/@plasmate/ai))
 - [Open WebUI](https://github.com/plasmate-labs/openwebui-plasmate) - Tool and function for self-hosted LLM interfaces (124K stars).
+- [GitHub Copilot](https://github.com/plasmate-labs/copilot-plasmate) - Copilot SDK extension for structured web browsing.
 
 ## Automation & No-Code
 
