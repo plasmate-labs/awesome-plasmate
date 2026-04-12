@@ -75,6 +75,7 @@
 - [Scrapy Middleware](https://github.com/plasmate-labs/scrapy-plasmate) - Drop-in Scrapy downloader middleware using Plasmate.
 - [Python Scraper](https://github.com/plasmate-labs/plasmate-python) - Standalone Python scraping toolkit with batch support.
 - [ScrapeGraphAI](https://github.com/plasmate-labs/scrapegraphai-plasmate) - Plasmate fetcher for graph-based AI scraping pipelines.
+- [Crawl4AI](https://github.com/plasmate-labs/crawl4ai-plasmate) - Drop-in replacement for Crawl4AI with 10-100x token compression.
 
 ## Auditing Tools
 
