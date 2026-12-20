@@ -77,6 +77,7 @@
 - [Make.com](https://github.com/plasmate-labs/make-plasmate) - Custom app for visual workflow automation (Zapier alternative).
 - [Zapier](https://github.com/plasmate-labs/zapier-plasmate) - Zapier CLI app with 4 actions and page change trigger.
 - [Airtable](https://github.com/plasmate-labs/airtable-plasmate) - Store web content in Airtable with automation scripts.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Web Scraping
 
